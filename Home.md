@@ -1,1 +1,1 @@
-Welcome to the Grocery wiki!
+# Project Documentation for the Grocery App
