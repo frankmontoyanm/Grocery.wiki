@@ -10,7 +10,7 @@
 |7| A user should be able to pay for the items in the cart with cashier | High | None |
 |8| A user should be able to have the groceries delivered to them from grocery store | High | None|
 |9| A user should be able to delete items from their cart | High | None |
-|10| A user should be able to leave a product review on app | Low | None |
+|10| A user should be make a complaint to the manager | Low | None |
 |11| A user should be able to redeem coupons with cashier| Low | None |
 
 
