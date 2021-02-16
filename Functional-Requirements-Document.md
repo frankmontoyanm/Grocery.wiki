@@ -7,11 +7,11 @@
 |4| A user should be able to add product and quantity to their cart on the app | High | None |
 |5| A user should be able to view product information in the app | High | None|
 |6| A user should be able to view all the items in their cart | High | None |
-|7| A user should be able to pay for the items in the cart | High | None |
-|8| A user should be able to have the groceries delivered to them | High | None|
+|7| A user should be able to pay for the items in the cart with cashier | High | None |
+|8| A user should be able to have the groceries delivered to them from grocery store | High | None|
 |9| A user should be able to delete items from their cart | High | None |
-|10| A user should be able to leave a product review | Low | None |
-|11| A user should be able to redeem coupons | Low | None |
+|10| A user should be able to leave a product review on app | Low | None |
+|11| A user should be able to redeem coupons with cashier| Low | None |
 
 
 
