@@ -3,5 +3,4 @@
 
 [Non-Functional Requirements Document] (https://github.com/frankmontoyanm/Grocery/wiki/Non-Functional-Requirements-Document)
 
-[Use-Case Diagram] 
-()
+[Use-Case Diagram] (https://github.com/frankmontoyanm/Grocery/wiki/Use-Case-Diagram)
