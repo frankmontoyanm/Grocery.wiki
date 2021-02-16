@@ -12,6 +12,8 @@
 |9| A user should be able to delete items from their cart | High | None |
 |10| A user should be make a complaint to the manager | Low | None |
 |11| A user should be able to redeem coupons with cashier| Low | None |
+|12| A user should be able to request help from a store clerk | Low | None |
+
 
 
 
