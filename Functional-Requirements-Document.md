@@ -16,6 +16,11 @@
 |13| A user should be able to pay for items with cash | Low | None |
 |14| A user should be able to pay for items with credit | Low | None |
 |15| A user should be able to pay for items with debit | Low | None |
+|16| A user should be able to input information to register for an account | Low | None |
+|17| A user should be able to verify information used to register for account | Low | None |
+
+
+
 
 
 
