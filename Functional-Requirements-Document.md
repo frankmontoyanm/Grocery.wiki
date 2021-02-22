@@ -13,6 +13,10 @@
 |10| A user should be make a complaint to the manager | Low | None |
 |11| A user should be able to redeem coupons with cashier| Low | None |
 |12| A user should be able to request help from a store clerk | Low | None |
+|13| A user should be able to pay for items with cash | Low | None |
+|14| A user should be able to pay for items with credit | Low | None |
+|15| A user should be able to pay for items with debit | Low | None |
+
 
 
 
