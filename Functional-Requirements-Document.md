@@ -18,6 +18,20 @@
 |15| A user should be able to pay for items with debit | Low | None |
 |16| A user should be able to input information to register for an account | Low | None |
 |17| A user should be able to verify information used to register for account | Low | None |
+|18| A user should be able to create an account  | Low | None |
+|19| A user should be able to specify who can help you | Low | None |
+|20| A user should be able to specify their needs with what they need help with | Low | None |
+|21| A user should be able to submit request for help  | Low | None |
+|22| A user should be able to  | Low | None |
+|23| A user should be able to have their age verified | Low | None |
+|24| A user should be able to write a complaint | Low | None |
+|25| A user should be able to submit complaint  | Low | None |
+|26| A user should be able to type out review | Low | None |
+|27| A user should be able to submit review | Low | None |
+|28| A user should be able to have their groceries bagged | Low | None |
+|29| A user should be able to have their groceries karted | Low | None |
+|30| A user should be able to have their groceries packed for delivery| Low | None |
+
 
 
 
