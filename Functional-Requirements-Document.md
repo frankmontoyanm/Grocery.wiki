@@ -31,6 +31,7 @@
 |28| A user should be able to have their groceries bagged | Low | None |
 |29| A user should be able to have their groceries karted | Low | None |
 |30| A user should be able to have their groceries packed for delivery| Low | None |
+|31| A user should be able to Logout | High | None |
 
 
 
